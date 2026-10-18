@@ -11,7 +11,7 @@ I lead AI initiatives for [mindline.sg](https://mindline.sg){:target="_blank"}, 
 My work focuses on a portfolio of projects at the intersection of AI and mental health, exploring how technology can help scale and improve our mental health care systems.
 I'm passionate to explore how AI can support human flourishing, by helping people who are struggling find timely and appropriate support.
 
-This semester, I'm [teaching](https://onnokampman.com/teaching) a course on AI for Healthcare at the National University of Singapore.
+I am an [adjunct lecturer](https://onnokampman.com/teaching) teaching AI for Healthcare at the [National University of Singapore](https://www.stat.nus.edu.sg/our-people/faculty-members/).
 
 I'm also involved with [SEACrowd](https://seacrowd.github.io){:target="_blank"}, a non-profit organization working to boost AI performance and inclusion across Southeast Asia.
 We run a local apprenticeship program to train the next generation of AI researchers and builders.
