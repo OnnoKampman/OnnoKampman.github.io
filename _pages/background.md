@@ -22,7 +22,7 @@ I sit on a Working Group at Duke-NUS CoRE-SDO to develop and adapt ISO standards
 Additionally, I remain affiliated with the University of Cambridge as a [Visiting Scientist](https://neuroscience.cam.ac.uk/member/opk20){:target="_blank"}, where my research focuses on developing algorithms for characterizing brain connectivity from MRI scans and understanding how connectivity is altered in depression.
 
 I also remain active in the research community.
-I am a reviewer for NeurIPS, ACL, the Journal of Affective Computing, and Network Neuroscience.
+I am a reviewer for NeurIPS, ACL, IEEE Transactions on Affective Computing, and Network Neuroscience.
 
 I completed my PhD in the [Adaptive Brain Lab](https://www.abg.psychol.cam.ac.uk/){:target="_blank"} at the University of Cambridge's Department of Psychology, under the supervision of [Zoe Kourtzi](https://www.psychol.cam.ac.uk/staff/professor-zoe-kourtzi){:target="_blank"} and [Mark van der Wilk](https://mvdw.uk){:target="_blank"}.
 Here, I worked on AI for Brain Science and Mental Health and computational cognitive neuroscience approaches to learning and decision making.
