@@ -6,6 +6,7 @@ permalink: /publication/2026-03-04-affective-language-processing
 excerpt: "Survey paper on the use of LLMs in mental healthcare."
 date: 2026-03-04
 venue: 'IEEE Transactions on Affective Computing'
+pdf: '/files/publications/2026-03-04-affective-language-processing.pdf'
 paperurl: 'https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=11664281'
 citation: "Wu et al. (2026). &quot;Affective language processing for mental healthcare: A survey of LLM-based approaches across the care continuum.&quot; <i>IEEE Transactions on Affective Computing</i>."
 ---

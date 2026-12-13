@@ -6,7 +6,8 @@ permalink: /publication/2024-11-24-a-multi-agent
 excerpt: 'A general-purpose, human-in-the-loop dual dialogue system to support mental health care professionals and found that the proposed responses matched a reasonable human quality in demonstrating empathy, showing its appropriateness for augmenting the work of mental health care providers.'
 date: 2024-11-24
 venue: 'arXiv'
-paperurl: 'https://arxiv.org/pdf/2411.18429'
+pdf: '/files/publications/2024-11-24-a-multi-agent.pdf'
+paperurl: 'https://arxiv.org/abs/2411.18429'
 citation: 'Kampman et al. (2024). &quot;A Multi-Agent Dual Dialogue System to Support Mental Health Care Providers.&quot; <i>arXiv</i>.'
 ---
 

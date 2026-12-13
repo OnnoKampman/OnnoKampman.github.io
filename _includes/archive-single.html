@@ -61,7 +61,12 @@
         {% assign link_label = "PDF" %}
       {% endif %}
 
-      {% if post.paperurl %}
+      {% if post.pdf %}
+        <div class="publication-pdf-link">
+          <a href="{{ base_path }}{{ post.pdf }}" class="btn btn--small" target="_blank" rel="noopener noreferrer">PDF</a>
+          {% if post.paperurl %}<a href="{{ post.paperurl }}" class="btn btn--small" target="_blank" rel="noopener noreferrer">Publisher</a>{% endif %}
+        </div>
+      {% elsif post.paperurl %}
         <div class="publication-pdf-link"><a href="{{ post.paperurl }}" class="btn btn--small" target="_blank" rel="noopener noreferrer">{{ link_label }}</a></div>
       {% endif %}
 
